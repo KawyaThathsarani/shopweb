@@ -15,7 +15,8 @@ function Hero() {
                 <h1 className=" max-w-5xl text-4xl text-black font-bold leading-tight md:text-6xl"> Discover Your{""} </h1>   
                 <h1 className=" max-w-5xl text-5xl text-black font-bold leading-tight md:text-7xl"><AnimatedGradientText colorFrom="#f6c693" colorTo="#814b13" speed={1.5}> Next Favorite ... </AnimatedGradientText></h1>
 
-                <p className=" mt-6 max-w-5xl text-slate-500">    <TextAnimate
+                <p className=" mt-6 max-w-5xl text-slate-500">    
+                    <TextAnimate
                       variants={{
                         hidden: {
                           opacity: 0,

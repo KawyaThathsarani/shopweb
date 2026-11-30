@@ -1,6 +1,8 @@
 
 import Product from "./Product";
 import { TextAnimate } from "@/components/ui/text-animate";
+import { Button } from "@/components/ui/button";
+
 
 function ProductGrid({ products, total, loading, error }) {
 
@@ -21,9 +23,29 @@ function ProductGrid({ products, total, loading, error }) {
 
         {loading ? (
 
-            <p className="mt-8 text-center text-slate-500">
-            Loading products...
-            </p>
+        <div className="product-list grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3" aria-label="Loading products....">
+
+            {Array.from({ length: 8 }).map((_, index) => (
+
+            <div
+                key={index}
+                className="animate-pulse rounded-2xl border bg-white p-4 shadow-sm"
+            >
+                <div className="h-40 rounded-xl bg-slate-100"></div>
+
+                <div className="mt-4 h-4 w-3/4 rounded bg-slate-300"></div>
+
+                <div className="mt-3 h-3 w-1/3 rounded bg-slate-300"></div>
+
+                <div className="mt-4 h-5 w-1/3 rounded bg-slate-300"></div>
+
+                <div className="mt-4 h-5 w-1/3 rounded bg-slate-300"></div>
+
+            </div>
+
+            ))}
+
+        </div>
 
         ) : error ? (
 
