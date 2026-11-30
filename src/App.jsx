@@ -63,9 +63,9 @@ function App() {
   
 return (
   <div id="home">
-    <Header />
+    <Header search={filters.search} onSearch={keyword => updateFilter("search",keyword)}/>
 
-    <Hero />
+    <Hero />   
 
     <main
       id="products"
